@@ -28,21 +28,21 @@ public class SpeechBubble : MonoBehaviour
         return Mathf.Max(duration, 1.5f);
     }
 
-    public void Say(string msg)
+   // public void Say(string msg)
 
-    {
-        Say(msg, EstimateReadingDuration(msg));
-    }
+   // {
+       // Say(msg, EstimateReadingDuration(msg));
+    //}
 
-    public virtual void Say(string msg, float duration)
+    //public virtual void Say(string msg, float duration)
 
-    {
-        hideTime = Time.time + duration;
+   //{
+        //hideTime = Time.time + duration;
 
-        textMesh.text = msg;
+       //textMesh.text = msg;
 
-        root.gameObject.SetActive(true);
-    }
+       // root.gameObject.SetActive(true);
+    //}//
 
 
     void UpdateText()

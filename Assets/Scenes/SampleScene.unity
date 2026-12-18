@@ -952,8 +952,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1233722342}
-  - component: {fileID: 1233722343}
   - component: {fileID: 1233722344}
+  - component: {fileID: 1233722345}
   m_Layer: 0
   m_Name: SpeechBubble
   m_TagString: Untagged
@@ -977,20 +977,6 @@ Transform:
   - {fileID: 476898206}
   m_Father: {fileID: 871133600}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1233722343
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1233722341}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 48afbe6169cddb341951160ebb5ca876, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::SpeechBubble
-  root: {fileID: 476898206}
-  textMesh: {fileID: 1574550119}
 --- !u!65 &1233722344
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1012,6 +998,21 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 1.95318, y: 2.6562905, z: 3.589276}
   m_Center: {x: -0.47658986, y: -0.82814527, z: 0.060148597}
+--- !u!114 &1233722345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1233722341}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c639dce7bfb0e040af3b43f108b18ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSystem
+  content: {fileID: 0}
+  root: {fileID: 476898205}
+  dialogue: {fileID: 11400000, guid: 9e2d4703d758a584893bdf7706b96584, type: 2}
 --- !u!1 &1346599185
 GameObject:
   m_ObjectHideFlags: 0
