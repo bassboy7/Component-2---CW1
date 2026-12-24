@@ -1,6 +1,7 @@
-using UnityEngine;
-using TMPro;
 using System.Collections;
+using System.Collections.Generic;
+using TMPro;
+using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class Dialogue : MonoBehaviour
@@ -10,7 +11,8 @@ public class Dialogue : MonoBehaviour
     public float textSpeed;
 
     private int index;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+
+    // Start is called before the first frame update
     void Start()
     {
         textComponent.text = string.Empty;
@@ -20,25 +22,33 @@ public class Dialogue : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        if (Mouse.current.leftButton.wasPressedThisFrame) //This checks if the left mouse button was pressed this frame, which progresses the dialogue to the next line. This input can be changed to any input. Example: Keyboard.current.spaceKey.wasPressedThisFrame for the spacebar.
+        if (Mouse.current.leftButton.wasPressedThisFrame)
         {
-            NextLine();
-        }
-        else
-        {
-            StopAllCoroutines();
-            textComponent.text = lines[index];
+            if (textComponent.text == lines[index])
+            {
+                NextLine();
+            }
+            else
+            {
+                StopAllCoroutines();
+                textComponent.text = lines[index];
+            }
         }
 
-        if (Gamepad.current.buttonSouth.wasPressedThisFrame) // Controller input for the A button on an Xbox controller or the Cross button on a PlayStation controller.
+        if (Gamepad.current.buttonSouth.wasPressedThisFrame)
         {
-            NextLine();
+            if (textComponent.text == lines[index])
+            {
+                NextLine();
+            }
+            else
+            {
+                StopAllCoroutines();
+                textComponent.text = lines[index];
+            }
         }
-        else
-        {
-            StopAllCoroutines();
-            textComponent.text = lines[index];
-        }
+
+
     }
 
     void StartDialogue()

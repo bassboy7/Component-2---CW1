@@ -1227,7 +1227,7 @@ MonoBehaviour:
   - hrello!!!
   - text
   - wowwww
-  textSpeed: 0.3
+  textSpeed: 0.2
 --- !u!114 &1395567039
 MonoBehaviour:
   m_ObjectHideFlags: 0
